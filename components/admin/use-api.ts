@@ -10,12 +10,14 @@ export function useAdminApi() {
   const [toast, setToast] = useState<{ ok: boolean; msg: string } | null>(null);
 
   const call = async (method: 'POST' | 'PATCH' | 'DELETE', url: string, body?: unknown): Promise<boolean> => {
+    // FormData (upload file): biarkan browser mengisi Content-Type + boundary sendiri
+    const isForm = body instanceof FormData;
     setBusy(true);
     try {
       const res = await fetch(url, {
         method,
-        headers: { 'Content-Type': 'application/json' },
-        body: body === undefined ? undefined : JSON.stringify(body),
+        headers: isForm ? undefined : { 'Content-Type': 'application/json' },
+        body: body === undefined ? undefined : isForm ? body : JSON.stringify(body),
       });
       const data = await res.json().catch(() => ({}));
       setToast({ ok: res.ok, msg: data.message ?? (res.ok ? 'Berhasil.' : 'Gagal.') });
