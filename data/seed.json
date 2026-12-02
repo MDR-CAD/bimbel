@@ -1,0 +1,605 @@
+{
+ "programs": [
+  {
+   "id": 1,
+   "slug": "ahe",
+   "title": "Ahe",
+   "subtitle": "(Belajar Baca Tulis)",
+   "gradient_from": "#b6588c",
+   "gradient_to": "#d670aa",
+   "poster_url": "",
+   "urutan": 1
+  },
+  {
+   "id": 2,
+   "slug": "ase",
+   "title": "Ase",
+   "subtitle": "(Belajar Hitung)",
+   "gradient_from": "#50b18f",
+   "gradient_to": "#63d4ac",
+   "poster_url": "",
+   "urutan": 2
+  },
+  {
+   "id": 3,
+   "slug": "aga",
+   "title": "Aga",
+   "subtitle": "(Belajar Baca Tulis Huruf Arab)",
+   "gradient_from": "#e5c963",
+   "gradient_to": "#fce079",
+   "poster_url": "",
+   "urutan": 3
+  },
+  {
+   "id": 4,
+   "slug": "letsgo",
+   "title": "Let's Go",
+   "subtitle": "(Belajar Bahasa Inggris)",
+   "gradient_from": "#d08b40",
+   "gradient_to": "#eba960",
+   "poster_url": "",
+   "urutan": 4
+  },
+  {
+   "id": 5,
+   "slug": "sunshine",
+   "title": "Sunshine English",
+   "subtitle": "For Kids",
+   "gradient_from": "#40b8cf",
+   "gradient_to": "#5ed2e8",
+   "poster_url": "",
+   "urutan": 5
+  },
+  {
+   "id": 6,
+   "slug": "lkom",
+   "title": "L-Kom",
+   "subtitle": "(Belajar Komputer)",
+   "gradient_from": "#e05858",
+   "gradient_to": "#f77777",
+   "poster_url": "",
+   "urutan": 6
+  },
+  {
+   "id": 7,
+   "slug": "mapel",
+   "title": "Mapel SD",
+   "subtitle": "",
+   "gradient_from": "#89929c",
+   "gradient_to": "#a8b0b8",
+   "poster_url": "",
+   "urutan": 7
+  },
+  {
+   "id": 8,
+   "slug": "pracalis",
+   "title": "Pracalis",
+   "subtitle": "(Pra Baca Tulis)",
+   "gradient_from": "#db48b3",
+   "gradient_to": "#f26dd0",
+   "poster_url": "",
+   "urutan": 8
+  },
+  {
+   "id": 9,
+   "slug": "pramatse",
+   "title": "Pramatse",
+   "subtitle": "(Pra Matematika Series)",
+   "gradient_from": "#43b398",
+   "gradient_to": "#5dccb2",
+   "poster_url": "",
+   "urutan": 9
+  },
+  {
+   "id": 10,
+   "slug": "rara",
+   "title": "Rara Art",
+   "subtitle": "(Menggambar & Mewarnai)",
+   "gradient_from": "#e09838",
+   "gradient_to": "#f7b359",
+   "poster_url": "",
+   "urutan": 10
+  },
+  {
+   "id": 11,
+   "slug": "sempoa",
+   "title": "Sempoa Kreatif",
+   "subtitle": "(Belajar Hitung Cepat)",
+   "gradient_from": "#4a8ad4",
+   "gradient_to": "#68a6ed",
+   "poster_url": "",
+   "urutan": 11
+  }
+ ],
+ "students": [
+  {
+   "id": 1,
+   "nama_lengkap": "Faza Alfia Rohmah",
+   "program_slug": "ahe",
+   "tanggal_lahir": "2018-03-15"
+  },
+  {
+   "id": 2,
+   "nama_lengkap": "Ahmad Budi Santoso",
+   "program_slug": "ase",
+   "tanggal_lahir": "2017-07-22"
+  },
+  {
+   "id": 3,
+   "nama_lengkap": "Siti Nur Halimah",
+   "program_slug": "aga",
+   "tanggal_lahir": "2018-11-05"
+  },
+  {
+   "id": 4,
+   "nama_lengkap": "Rizky Maulana",
+   "program_slug": "letsgo",
+   "tanggal_lahir": "2016-04-18"
+  },
+  {
+   "id": 5,
+   "nama_lengkap": "Nabila Putri Rahayu",
+   "program_slug": "sunshine",
+   "tanggal_lahir": "2017-09-30"
+  },
+  {
+   "id": 6,
+   "nama_lengkap": "Farhan Dwi Saputra",
+   "program_slug": "lkom",
+   "tanggal_lahir": "2015-12-10"
+  },
+  {
+   "id": 7,
+   "nama_lengkap": "Zahra Aulia Fitri",
+   "program_slug": "mapel",
+   "tanggal_lahir": "2016-06-25"
+  },
+  {
+   "id": 8,
+   "nama_lengkap": "Muhammad Ilham",
+   "program_slug": "pracalis",
+   "tanggal_lahir": "2019-01-08"
+  },
+  {
+   "id": 9,
+   "nama_lengkap": "Anisa Dewi Lestari",
+   "program_slug": "pramatse",
+   "tanggal_lahir": "2018-08-14"
+  },
+  {
+   "id": 10,
+   "nama_lengkap": "Kevin Arya Pratama",
+   "program_slug": "rara",
+   "tanggal_lahir": "2017-02-28"
+  }
+ ],
+ "spp_payments": [
+  {
+   "id": 1,
+   "student_id": 1,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 2,
+   "student_id": 1,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 3,
+   "student_id": 1,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 4,
+   "student_id": 1,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 5,
+   "student_id": 1,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 6,
+   "student_id": 1,
+   "bulan": "Juni 2026",
+   "status": "Belum Bayar",
+   "nominal": 150000
+  },
+  {
+   "id": 7,
+   "student_id": 2,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 8,
+   "student_id": 2,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 9,
+   "student_id": 2,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 10,
+   "student_id": 2,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 11,
+   "student_id": 2,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 12,
+   "student_id": 2,
+   "bulan": "Juni 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 13,
+   "student_id": 3,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 14,
+   "student_id": 3,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 15,
+   "student_id": 3,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 16,
+   "student_id": 3,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 17,
+   "student_id": 3,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 18,
+   "student_id": 3,
+   "bulan": "Juni 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 19,
+   "student_id": 4,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 20,
+   "student_id": 4,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 21,
+   "student_id": 4,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 22,
+   "student_id": 4,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 23,
+   "student_id": 4,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 24,
+   "student_id": 4,
+   "bulan": "Juni 2026",
+   "status": "Belum Bayar",
+   "nominal": 150000
+  },
+  {
+   "id": 25,
+   "student_id": 5,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 26,
+   "student_id": 5,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 27,
+   "student_id": 5,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 28,
+   "student_id": 5,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 29,
+   "student_id": 5,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 30,
+   "student_id": 5,
+   "bulan": "Juni 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 31,
+   "student_id": 6,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 32,
+   "student_id": 6,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 33,
+   "student_id": 6,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 34,
+   "student_id": 6,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 35,
+   "student_id": 6,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 36,
+   "student_id": 6,
+   "bulan": "Juni 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 37,
+   "student_id": 7,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 38,
+   "student_id": 7,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 39,
+   "student_id": 7,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 40,
+   "student_id": 7,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 41,
+   "student_id": 7,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 42,
+   "student_id": 7,
+   "bulan": "Juni 2026",
+   "status": "Belum Bayar",
+   "nominal": 150000
+  },
+  {
+   "id": 43,
+   "student_id": 8,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 44,
+   "student_id": 8,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 45,
+   "student_id": 8,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 46,
+   "student_id": 8,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 47,
+   "student_id": 8,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 48,
+   "student_id": 8,
+   "bulan": "Juni 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 49,
+   "student_id": 9,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 50,
+   "student_id": 9,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 51,
+   "student_id": 9,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 52,
+   "student_id": 9,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 53,
+   "student_id": 9,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 54,
+   "student_id": 9,
+   "bulan": "Juni 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 55,
+   "student_id": 10,
+   "bulan": "Januari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 56,
+   "student_id": 10,
+   "bulan": "Februari 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 57,
+   "student_id": 10,
+   "bulan": "Maret 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 58,
+   "student_id": 10,
+   "bulan": "April 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 59,
+   "student_id": 10,
+   "bulan": "Mei 2026",
+   "status": "Lunas",
+   "nominal": 150000
+  },
+  {
+   "id": 60,
+   "student_id": 10,
+   "bulan": "Juni 2026",
+   "status": "Belum Bayar",
+   "nominal": 150000
+  }
+ ],
+ "admins": [
+  {
+   "id": 1,
+   "username": "admin",
+   "password_hash": "$2y$12$oC0ATKOewWvvlXpZG7NJCeIxgF4JB5GDocabTn9GftFesShiosCJW"
+  }
+ ]
+}
